@@ -301,11 +301,11 @@ public class ConnectDialog extends MageDialog {
         });
         panelFlag.add(btnFlagSearch);
 
-        btnFindMain.setIcon(new javax.swing.ImageIcon(getClass().getResource("/flags/de.png"))); // NOI18N
-        btnFindMain.setText("X");
-        btnFindMain.setToolTipText("Connect to xmage.de (first Europe server, most popular, registration needs)");
+        //btnFindMain.setIcon(new javax.swing.ImageIcon(getClass().getResource("/flags/de.png"))); // NOI18N
+        btnFindMain.setText("Soultare");
+        btnFindMain.setToolTipText("Connect to Soul's server (made by an idiot, may not be online)");
         btnFindMain.setAlignmentY(0.0F);
-        btnFindMain.setEnabled(false);
+        btnFindMain.setEnabled(true);
         btnFindMain.setMargin(new java.awt.Insets(2, 2, 2, 2));
         btnFindMain.setMaximumSize(new java.awt.Dimension(42, 23));
         btnFindMain.setMinimumSize(new java.awt.Dimension(42, 23));
@@ -720,7 +720,7 @@ public class ConnectDialog extends MageDialog {
     }//GEN-LAST:event_btnForgotPasswordActionPerformed
 
     private void connectXmageDe(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFind1findPublicServerActionPerformed
-        String serverAddress = "xmage.de";
+        String serverAddress = "games.soultare.com";
         this.txtServer.setText(serverAddress);
         this.txtPort.setText("17171");
         // Update userName and password according to the chosen server.
@@ -769,7 +769,7 @@ public class ConnectDialog extends MageDialog {
     }//GEN-LAST:event_btnWhatsNewActionPerformed
 
     private void btnFindMainActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFindMainActionPerformed
-        setServerSettings("xmage.de", "17171", true);
+        setServerSettings("games.soultare.com", "17171", false);
     }//GEN-LAST:event_btnFindMainActionPerformed
 
     private void btnFindEUActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFindEUActionPerformed
